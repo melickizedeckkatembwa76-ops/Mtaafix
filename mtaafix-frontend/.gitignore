@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment variables (NEVER commit API keys)
+.env
+.env.local
+.env.production
+.env.*.local
+
+# Editor and OS
+.DS_Store
+*.log
+.idea/
+.vscode/
+*.swp
+*.swo

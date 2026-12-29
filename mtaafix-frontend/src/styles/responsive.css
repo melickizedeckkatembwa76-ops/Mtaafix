@@ -1,0 +1,117 @@
+@import './variables.css';
+
+/* Responsive Utilities & Layout Breakpoints */
+
+/* Mobile First Base Helpers */
+.hide-on-mobile {
+  display: none !important;
+}
+
+.show-on-mobile {
+  display: block !important;
+}
+
+/* Tablet (>= 768px) */
+@media (min-width: 768px) {
+  .hide-on-mobile {
+    display: initial !important;
+  }
+
+  .show-on-mobile {
+    display: none !important;
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+  }
+
+  .grid-4 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+  }
+}
+
+/* Desktop (>= 1024px) */
+@media (min-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .admin-layout-wrapper {
+    display: flex;
+    min-height: 100vh;
+  }
+
+  .admin-sidebar-container {
+    display: block !important;
+    position: static !important;
+    transform: none !important;
+  }
+
+  .admin-sidebar {
+    width: 260px;
+    flex-shrink: 0;
+  }
+
+  .admin-content-area {
+    flex: 1;
+    overflow-x: hidden;
+  }
+
+  .hide-on-desktop {
+    display: none !important;
+  }
+}
+
+/* Tablet & Mobile (< 1024px) */
+@media (max-width: 1023px) {
+  .admin-sidebar-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 280px !important;
+    transform: translateX(-100%);
+    transition: transform 0.25s ease-in-out;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+  }
+
+  .admin-sidebar-container.mobile-open {
+    transform: translateX(0);
+  }
+
+  .admin-cockpit-grid {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+/* Mobile Adjustments (<= 767px) */
+@media (max-width: 767px) {
+  :root {
+    --font-size-3xl: 1.5rem;
+    --font-size-2xl: 1.25rem;
+    --space-6: 1rem;
+    --space-8: 1.5rem;
+  }
+
+  .card {
+    padding: var(--space-4);
+  }
+
+  .table-container {
+    border-radius: var(--radius-md);
+  }
+
+  .admin-cockpit-grid {
+    grid-template-columns: 1fr !important;
+  }
+}

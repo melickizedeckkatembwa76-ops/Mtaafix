@@ -1,0 +1,582 @@
+{
+  "dataset": "MTAAFIX Tanzania Verified & OpenStreetMap Geographic Reference Landmarks",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors (ODbL) & MTAAFIX Survey Verification",
+  "coordinateSystem": "WGS84 GeoJSON [longitude, latitude]",
+  "records": [
+    {
+      "externalId": "way/363910319",
+      "name": "National Institute of Transport (NIT)",
+      "officialName": "National Institute of Transport",
+      "aliases": [
+        "NIT",
+        "National Institute of Transport",
+        "National Institute Transport",
+        "Chuo cha Taifa cha Usafirishaji",
+        "Chuo cha NIT",
+        "NIT Mabibo",
+        "NIT Main Campus"
+      ],
+      "category": "COLLEGE_UNIVERSITY",
+      "description": "Chuo cha Taifa cha Usafirishaji (NIT), Mabibo Road, Mabibo Relini, Ubungo, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Mabibo",
+      "address": "Mabibo Road, Mabibo Relini, Ubungo, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2218501, -6.8029725]
+      },
+      "boundary": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [39.2191138, -6.8004948],
+            [39.2246115, -6.8004948],
+            [39.2246115, -6.8053988],
+            [39.2191138, -6.8053988],
+            [39.2191138, -6.8004948]
+          ]
+        ]
+      },
+      "boundaryVerified": true,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "way/363008694",
+      "name": "Loyola High School",
+      "officialName": "Loyola High School Dar es Salaam",
+      "aliases": [
+        "Loyola",
+        "Loyola High School",
+        "Loyola Secondary School",
+        "Shule ya Sekondari Loyola",
+        "Loyola Mabibo",
+        "Loyola Farasi"
+      ],
+      "category": "SCHOOL",
+      "description": "Shule ya Sekondari ya Loyola, Kigogo Road, Mabibo Farasi, Ubungo, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Mabibo",
+      "address": "Kigogo Road, Mabibo Farasi, Ubungo, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2317281, -6.8148511]
+      },
+      "boundary": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [39.2298598, -6.8130078],
+            [39.2329445, -6.8130078],
+            [39.2329445, -6.8164390],
+            [39.2298598, -6.8164390],
+            [39.2298598, -6.8130078]
+          ]
+        ]
+      },
+      "boundaryVerified": true,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "relation/5477216",
+      "name": "Mabibo",
+      "officialName": "Mabibo Ward",
+      "aliases": [
+        "Mabibo",
+        "Mabibo Ward",
+        "Kata ya Mabibo",
+        "Mabibo Ubungo",
+        "Mabibo Dar es Salaam",
+        "Mabibo Relini",
+        "Mabibo Farasi"
+      ],
+      "category": "WARD",
+      "description": "Kata ya Mabibo, Wilaya ya Ubungo, Mkoa wa Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Mabibo",
+      "address": "Mabibo Ward, Ubungo Municipal, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2273417, -6.8083520]
+      },
+      "boundary": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [39.2132517, -6.7965863],
+            [39.2456713, -6.7965863],
+            [39.2456713, -6.8203036],
+            [39.2132517, -6.8203036],
+            [39.2132517, -6.7965863]
+          ]
+        ]
+      },
+      "boundaryVerified": true,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "way/363878374",
+      "name": "NIT Dispensary",
+      "officialName": "NIT Dispensary Mabibo",
+      "aliases": [
+        "NIT Dispensary",
+        "Zahanati ya NIT",
+        "NIT Clinic"
+      ],
+      "category": "HOSPITAL",
+      "description": "Zahanati ya Chuo cha Taifa cha Usafirishaji (NIT), Mabibo Relini, Ubungo.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Mabibo",
+      "address": "Mabibo Relini, Ubungo, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2200096, -6.8034547]
+      },
+      "boundaryVerified": false,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "UNVERIFIED",
+      "isVerified": false,
+      "isActive": true
+    },
+    {
+      "externalId": "way/udsm-mlimani",
+      "name": "University of Dar es Salaam (UDSM) Main Campus",
+      "officialName": "University of Dar es Salaam Mlimani Campus",
+      "aliases": [
+        "UDSM",
+        "University of Dar es Salaam",
+        "Chuo Kikuu cha Dar es Salaam",
+        "Mlimani Campus"
+      ],
+      "category": "COLLEGE_UNIVERSITY",
+      "description": "Chuo Kikuu cha Dar es Salaam, Mlimani Campus, Ubungo, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Ubungo",
+      "address": "Observation Hill, University Road, Ubungo, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2065, -6.7785]
+      },
+      "boundary": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [39.1980, -6.7700],
+            [39.2150, -6.7700],
+            [39.2150, -6.7870],
+            [39.1980, -6.7870],
+            [39.1980, -6.7700]
+          ]
+        ]
+      },
+      "boundaryVerified": true,
+      "source": "ADMIN_SURVEY",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "way/mlimani-city",
+      "name": "Mlimani City Mall",
+      "officialName": "Mlimani City Complex",
+      "aliases": [
+        "Mlimani City",
+        "Mlimani City Mall",
+        "Mlimani"
+      ],
+      "category": "SHOPPING",
+      "description": "Kituo cha Biashara cha Mlimani City, Sam Nujoma Road, Ubungo, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Mwenge",
+      "address": "Sam Nujoma Road, Ubungo, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2195, -6.7725]
+      },
+      "boundary": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [39.2170, -6.7705],
+            [39.2220, -6.7705],
+            [39.2220, -6.7745],
+            [39.2170, -6.7745],
+            [39.2170, -6.7705]
+          ]
+        ]
+      },
+      "boundaryVerified": true,
+      "source": "ADMIN_SURVEY",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "way/muhimbili-mnh",
+      "name": "Muhimbili National Hospital",
+      "officialName": "Muhimbili National Hospital (MNH)",
+      "aliases": [
+        "MNH",
+        "Muhimbili",
+        "Muhimbili Hospital",
+        "Hospitali ya Taifa Muhimbili",
+        "Muhimbili National Hospital"
+      ],
+      "category": "HOSPITAL",
+      "description": "Hospitali ya Taifa ya Muhimbili, Kalenga Street, Upanga Magharibi, Ilala, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ilala",
+      "ward": "Upanga Magharibi",
+      "address": "Kalenga Street, Upanga Magharibi, Ilala, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2748, -6.8065]
+      },
+      "boundary": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [39.2720, -6.8040],
+            [39.2780, -6.8040],
+            [39.2780, -6.8090],
+            [39.2720, -6.8090],
+            [39.2720, -6.8040]
+          ]
+        ]
+      },
+      "boundaryVerified": true,
+      "source": "ADMIN_SURVEY",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "osm/ubungo-police-urafiki",
+      "name": "Urafiki Police Station",
+      "officialName": "Kituo cha Polisi Urafiki (Ubungo)",
+      "aliases": [
+        "Kituo cha Polisi Urafiki",
+        "Urafiki Police",
+        "Polisi Ubungo",
+        "Ubungo Police Station"
+      ],
+      "category": "POLICE_STATION",
+      "description": "Kituo cha Polisi Urafiki, Morogoro Road, Ubungo, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Ubungo",
+      "address": "Morogoro Road, Ubungo, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2155, -6.7921]
+      },
+      "boundaryVerified": false,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "osm/mabibo-health-centre",
+      "name": "Mabibo Health Centre",
+      "officialName": "Kituo cha Afya Mabibo",
+      "aliases": [
+        "Kituo cha Afya Mabibo",
+        "Mabibo Hospital",
+        "Mabibo Dispensary",
+        "Zahanati ya Mabibo"
+      ],
+      "category": "HOSPITAL",
+      "description": "Kituo cha Afya cha Kata ya Mabibo, Ubungo, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Mabibo",
+      "address": "Mabibo, Ubungo, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2282, -6.8076]
+      },
+      "boundaryVerified": false,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "UNVERIFIED",
+      "isVerified": false,
+      "isActive": true
+    },
+    {
+      "externalId": "osm/dawasa-ubungo",
+      "name": "DAWASA Ubungo Regional Office",
+      "officialName": "Dar es Salaam Water and Sewerage Authority - Ubungo",
+      "aliases": [
+        "DAWASA Ubungo",
+        "Ubungo Maji",
+        "Mamlaka ya Maji Ubungo",
+        "DAWASA"
+      ],
+      "category": "WATER_SERVICE",
+      "description": "Ofisi ya Mamlaka ya Maji Safi na Usafi wa Mazingira (DAWASA) Ubungo.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Ubungo",
+      "address": "Ubungo Maji, Morogoro Road, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2130, -6.7801]
+      },
+      "boundaryVerified": false,
+      "source": "OFFICIAL_GOVERNMENT",
+      "verificationStatus": "OFFICIAL",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "osm/fire-ilala-hq",
+      "name": "Fire and Rescue Force Station (Ilala HQ)",
+      "officialName": "Jeshi la Zimamoto na Uokoaji - Makao Makuu Ilala",
+      "aliases": [
+        "Zimamoto Ilala",
+        "Fire Station Ilala",
+        "Fire Roundabout",
+        "Kituo cha Zimamoto"
+      ],
+      "category": "FIRE_STATION",
+      "description": "Kituo Kikuu cha Jeshi la Zimamoto na Uokoaji, Ilala, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ilala",
+      "ward": "Jangwani",
+      "address": "Fire Roundabout, Morogoro Road, Ilala, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2785, -6.8122]
+      },
+      "boundaryVerified": false,
+      "source": "OFFICIAL_GOVERNMENT",
+      "verificationStatus": "OFFICIAL",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "osm/ubungo-municipal",
+      "name": "Ubungo",
+      "officialName": "Ubungo Municipal Council",
+      "aliases": [
+        "Ubungo",
+        "Wilaya ya Ubungo",
+        "Halmashauri ya Manispaa ya Ubungo",
+        "Ubungo District"
+      ],
+      "category": "DISTRICT",
+      "description": "Wilaya na Halmashauri ya Manispaa ya Ubungo, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Ubungo",
+      "address": "Ubungo, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2116, -6.7865]
+      },
+      "boundaryVerified": false,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "osm/sinza-ward",
+      "name": "Sinza",
+      "officialName": "Sinza Ward",
+      "aliases": [
+        "Sinza",
+        "Kata ya Sinza",
+        "Sinza Ubungo",
+        "Sinza Mori"
+      ],
+      "category": "WARD",
+      "description": "Kata ya Sinza, Wilaya ya Ubungo, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Sinza",
+      "address": "Sinza, Ubungo, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2286, -6.7834]
+      },
+      "boundaryVerified": false,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "osm/kariakoo-market",
+      "name": "Kariakoo Market",
+      "officialName": "Soko Kuu la Kariakoo",
+      "aliases": [
+        "Kariakoo",
+        "Soko la Kariakoo",
+        "Kariakoo Ilala"
+      ],
+      "category": "NEIGHBORHOOD",
+      "description": "Kituo na Eneo la Kariakoo, Ilala, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ilala",
+      "ward": "Kariakoo",
+      "address": "Kariakoo, Ilala, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2747, -6.8206]
+      },
+      "boundaryVerified": false,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "osm/morogoro-hospital",
+      "name": "Morogoro Regional Referral Hospital",
+      "officialName": "Hospitali ya Rufaa ya Mkoa wa Morogoro",
+      "aliases": [
+        "Morogoro Hospital",
+        "Hospitali ya Morogoro",
+        "Morogoro Town"
+      ],
+      "category": "HOSPITAL",
+      "description": "Hospitali ya Rufaa ya Mkoa wa Morogoro, Mkoa wa Morogoro.",
+      "region": "Morogoro",
+      "district": "Morogoro Urban",
+      "ward": "Boma",
+      "address": "Boma Road, Morogoro",
+      "location": {
+        "type": "Point",
+        "coordinates": [37.6656, -6.8211]
+      },
+      "boundaryVerified": false,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "osm/sua-morogoro",
+      "name": "Sokoine University of Agriculture (SUA)",
+      "officialName": "Sokoine University of Agriculture",
+      "aliases": [
+        "SUA",
+        "Sokoine University",
+        "Chuo Kikuu cha Sokoine",
+        "SUA Morogoro"
+      ],
+      "category": "COLLEGE_UNIVERSITY",
+      "description": "Chuo Kikuu cha Kilimo cha Sokoine (SUA), Morogoro.",
+      "region": "Morogoro",
+      "district": "Morogoro Urban",
+      "ward": "Mazimbu",
+      "address": "Morogoro",
+      "location": {
+        "type": "Point",
+        "coordinates": [37.6584, -6.8512]
+      },
+      "boundaryVerified": false,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "osm/udom-dodoma",
+      "name": "University of Dodoma (UDOM)",
+      "officialName": "The University of Dodoma",
+      "aliases": [
+        "UDOM",
+        "University of Dodoma",
+        "Chuo Kikuu cha Dodoma"
+      ],
+      "category": "COLLEGE_UNIVERSITY",
+      "description": "Chuo Kikuu cha Dodoma (UDOM), Chimwaga, Dodoma.",
+      "region": "Dodoma",
+      "district": "Dodoma Urban",
+      "ward": "Chimwaga",
+      "address": "Dodoma",
+      "location": {
+        "type": "Point",
+        "coordinates": [35.8027, -6.2139]
+      },
+      "boundaryVerified": false,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "osm/mabibo-mpakani-police-station",
+      "name": "Mabibo Mpakani Police Station",
+      "officialName": "Mabibo Mpakani Police Station (Kituo cha Polisi Mabibo)",
+      "aliases": [
+        "Mabibo Police Station",
+        "Mabibo Mpakani Police Station",
+        "Kituo cha Polisi Mabibo",
+        "Polisi Mabibo",
+        "Mabibo Mpakani Polisi",
+        "Police Station Mabibo"
+      ],
+      "category": "POLICE_STATION",
+      "description": "Kituo cha Polisi cha Mabibo Mpakani, Kata ya Mabibo, Ubungo, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Mabibo",
+      "address": "Mabibo Mpakani, Ubungo, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2287676, -6.8035477]
+      },
+      "boundaryVerified": false,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    },
+    {
+      "externalId": "osm/mabibo-mwisho-bus-stop",
+      "name": "Mabibo Mwisho",
+      "officialName": "Mabibo Mwisho Bus Stop",
+      "aliases": [
+        "Mabibo Mwisho",
+        "Kituo cha Mabibo Mwisho",
+        "Mabibo Mwisho Bus Stop",
+        "Mabibo Mwisho Ubungo",
+        "Mwisho Mabibo",
+        "Stendi ya Mabibo Mwisho"
+      ],
+      "category": "TRANSIT_STATION",
+      "description": "Kituo cha basi cha Mabibo Mwisho, Kata ya Mabibo, Ubungo, Dar es Salaam.",
+      "region": "Dar es Salaam",
+      "district": "Ubungo",
+      "ward": "Mabibo",
+      "address": "Mabibo Mwisho, Ubungo, Dar es Salaam",
+      "location": {
+        "type": "Point",
+        "coordinates": [39.2218613, -6.8090115]
+      },
+      "boundaryVerified": false,
+      "source": "OPENSTREETMAP",
+      "verificationStatus": "VERIFIED",
+      "isVerified": true,
+      "isActive": true
+    }
+  ]
+}
